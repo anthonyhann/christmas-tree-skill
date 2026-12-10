@@ -132,7 +132,6 @@ $(printf '\033[32m圣诞树准备好了\033[0m')
 按 Ctrl+C 停止。
 
 协议：CC BY-NC 4.0（个人免费，商用需授权）
-喜欢的话点个 Star：https://github.com/anthonyhann/christmas-tree
 
 DONE
 
