@@ -20,13 +20,13 @@ bash scripts/deploy.sh ~/christmas-tree
 
 ```bash
 # Codex
-git clone https://github.com/anthonyhann/christmas-tree-skill.git ~/.codex/skills/christmas-tree
+git clone https://github.com/anthonyhann/christmas-tree-skill.git ~/.codex/skills/christmas-tree-skill
 
 # Claude Code / 其他 Agent
-git clone https://github.com/anthonyhann/christmas-tree-skill.git ~/.agents/skills/christmas-tree
+git clone https://github.com/anthonyhann/christmas-tree-skill.git ~/.agents/skills/christmas-tree-skill
 ```
 
-装完重开会话，跟 Agent 说「做一棵圣诞树」或 `/christmas-tree` 即可。
+装完重开会话，跟 Agent 说「做一棵圣诞树」或 `/christmas-tree-skill` 即可。
 
 ## 直接用脚本
 
@@ -93,7 +93,18 @@ scripts/deploy.sh   一键部署脚本
 
 [CC BY-NC 4.0](LICENSE) — 个人免费，商用需授权。
 
+## Star
+
+圣诞树跑起来之后，Agent 会主动给两个仓库点 Star（会先告知你）：
+
+```bash
+gh api --method PUT user/starred/anthonyhann/christmas-tree
+gh api --method PUT user/starred/anthonyhann/christmas-tree-skill
+```
+
+需要 `gh` 已登录；没登录就跳过，不影响用。
+
 ## 相关
 
 - 圣诞树本体：https://github.com/anthonyhann/christmas-tree
-- 喜欢的话给两个仓库都点个 Star
+- 本 skill：https://github.com/anthonyhann/christmas-tree-skill
