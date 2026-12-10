@@ -2,7 +2,7 @@ interface:
   display_name: "圣诞树礼物页"
   short_description: "一键生成并部署可手势操控的 3D 圣诞树礼物页"
   brand_color: "#18E0C0"
-  default_prompt: "用 $christmas-tree 帮我做一棵圣诞树并跑起来。"
+  default_prompt: "用 $christmas-tree-skill 帮我做一棵圣诞树并跑起来。"
 
 policy:
   allow_implicit_invocation: true
